@@ -10142,3 +10142,56 @@ section.resume-section .resume-section-content {
     padding-bottom: 5rem;
   }
 }
+
+/* Custom Professional Enhancements */
+.lead {
+  line-height: 1.7;
+  max-width: 65ch;
+}
+
+.btn-primary {
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(189, 93, 56, 0.3);
+}
+
+.btn-outline-primary {
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-outline-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(189, 93, 56, 0.2);
+}
+
+.btn:focus,
+.btn:active:focus {
+  outline: 2px solid #bd5d38;
+  outline-offset: 2px;
+}
+
+section.resume-section ul.fa-ul li {
+  line-height: 1.8;
+}
+
+footer.bg-light {
+  border-top: 1px solid #dee2e6;
+}
+
+@media (max-width: 767px) {
+  .btn-lg {
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  .subheading {
+    font-size: 1.2rem;
+  }
+}
